@@ -5,8 +5,7 @@ import path from 'path'
 import { ViteImageOptimizer } from 'vite-plugin-image-optimizer'
 
 export default defineConfig({
-  base: '/Webb-main/',
-
+  base: '/Webb/',
   plugins: [
     react(),
     tailwindcss(),
@@ -17,7 +16,6 @@ export default defineConfig({
       webp: { lossless: true },
     }),
   ],
-
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
